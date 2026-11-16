@@ -55,7 +55,7 @@ export default function GlobalError({
               fontSize: "0.9375rem",
               fontWeight: 600,
               color: "#f8fafb",
-              background: "linear-gradient(180deg,#1b2229,#0a0d11)",
+              background: "linear-gradient(180deg,#147b9b,#0d6e8c)",
               cursor: "pointer",
             }}
           >
