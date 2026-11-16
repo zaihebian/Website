@@ -57,29 +57,32 @@ export default function Contact() {
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--ink-faint)]">
                   European &amp; Irish enterprise support
                 </p>
-                {/* The official logos ship with dark artwork, so they sit on a dark credential band. */}
-                <div className="mt-6 rounded-2xl bg-[#0b1114] px-5 py-6 ring-1 ring-[rgba(10,13,17,0.12)]">
-                  <div className="grid grid-cols-1 items-center justify-items-center gap-6 sm:grid-cols-3 sm:gap-8">
+                {/* Partner logos for light surfaces: the artwork is the coloured lockup each body
+                    publishes for white backgrounds, so it sits on a white credential band. */}
+                <div className="mt-6 rounded-2xl border border-[var(--line)] bg-white px-6 py-6">
+                  <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:gap-0">
                     <Image
-                      src="/official-support/european-regional-development-fund.png"
-                      alt="European Regional Development Fund"
-                      width={360}
-                      height={112}
-                      className="h-auto max-h-11 w-auto max-w-[210px] rounded-sm object-contain"
+                      src="/official-support/eu-erdf-lockup.png"
+                      alt="European Union, European Regional Development Fund"
+                      width={1455}
+                      height={453}
+                      className="h-12 w-auto object-contain sm:px-5"
                     />
+                    <span aria-hidden="true" className="hidden h-10 w-px shrink-0 bg-[rgba(13,110,140,0.22)] sm:block" />
                     <Image
-                      src="/official-support/local-enterprise-office.png"
-                      alt="Local Enterprise Office"
-                      width={180}
-                      height={180}
-                      className="h-14 w-14 rounded-sm object-contain"
-                    />
-                    <Image
-                      src="/official-support/enterprise-ireland.jpg"
+                      src="/official-support/enterprise-ireland-light.png"
                       alt="Enterprise Ireland"
-                      width={360}
-                      height={117}
-                      className="h-auto max-h-11 w-auto max-w-[210px] rounded-sm object-contain"
+                      width={1002}
+                      height={326}
+                      className="h-12 w-auto object-contain sm:px-5"
+                    />
+                    <span aria-hidden="true" className="hidden h-10 w-px shrink-0 bg-[rgba(13,110,140,0.22)] sm:block" />
+                    <Image
+                      src="/official-support/local-enterprise-office-light.png"
+                      alt="Local Enterprise Office"
+                      width={354}
+                      height={114}
+                      className="h-12 w-auto object-contain sm:px-5"
                     />
                   </div>
                 </div>
