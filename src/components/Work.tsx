@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Reveal from "@/components/Reveal";
 
 type CaseLink = {
@@ -14,10 +15,29 @@ type CaseStudy = {
   subtitle: string;
   role: string;
   points: string[];
+  image: { src: string; alt: string };
   links: CaseLink[];
 };
 
 const cases: CaseStudy[] = [
+  {
+    id: "nadclinic",
+    domain: "nadclinic.com",
+    label: "Healthcare · UK",
+    title: "NADclinic",
+    subtitle: "NAD+ longevity and IV therapy clinic",
+    role: "Service journey planning · Storefront design",
+    points: [
+      "Treatment catalogue spanning IV therapies, beauty and weight-loss programmes",
+      "Consultation-to-purchase journey with a knowledge base and FAQs",
+      "Conversion-focused service pages for a premium clinic brand",
+    ],
+    image: {
+      src: "/work/nadclinic.webp",
+      alt: "The NADclinic treatment suite, with cellular-science imagery for the NAD+ and IV therapy pages",
+    },
+    links: [{ label: "Visit nadclinic.com", url: "https://nadclinic.com/", track: "work-nadclinic" }],
+  },
   {
     id: "clinicdesk",
     domain: "clinicdesk.liqentech.com",
@@ -30,6 +50,10 @@ const cases: CaseStudy[] = [
       "Calendar-aware scheduling with reminders, multi-clinic and multi-clinician support",
       "Built for UK and Irish clinics, hosted in-region with GDPR-first data handling",
     ],
+    image: {
+      src: "/work/clinicdesk.webp",
+      alt: "A patient booking from a phone while the clinic calendar confirms the appointment",
+    },
     links: [
       { label: "Product overview", url: "https://clinicdesk.liqentech.com/", track: "work-clinicdesk" },
       { label: "Try the live demo", url: "https://book.liqentech.com/", track: "work-clinicdesk-demo" },
@@ -47,6 +71,10 @@ const cases: CaseStudy[] = [
       "Supplier, procurement and membership flows, built for a large catalogue",
       "Multi-language entry points for an export-oriented audience",
     ],
+    image: {
+      src: "/work/juusteel.webp",
+      alt: "Steel coils on the mill floor and the live spot-price dashboards behind them",
+    },
     links: [{ label: "Visit juusteel.com", url: "https://www.juusteel.com/", track: "work-juusteel" }],
   },
   {
@@ -61,21 +89,11 @@ const cases: CaseStudy[] = [
       "Two tracks: instant AI estimate for cut parts, 24-hour human review for the rest",
       "Incoterms (EXW / FCA / FOB), surface finishes, fasteners and 20+ languages",
     ],
+    image: {
+      src: "/work/juusteel-quote.webp",
+      alt: "Steel inventory, ISO certification and a drawing-to-quote flow",
+    },
     links: [{ label: "Visit the quote platform", url: "https://www.juusteel.com/quote/", track: "work-juusteel-quote" }],
-  },
-  {
-    id: "nadclinic",
-    domain: "nadclinic.com",
-    label: "Healthcare · UK",
-    title: "NADclinic",
-    subtitle: "NAD+ longevity and IV therapy clinic",
-    role: "Service journey planning · Storefront design",
-    points: [
-      "Treatment catalogue spanning IV therapies, beauty and weight-loss programmes",
-      "Consultation-to-purchase journey with a knowledge base and FAQs",
-      "Conversion-focused service pages for a premium clinic brand",
-    ],
-    links: [{ label: "Visit nadclinic.com", url: "https://nadclinic.com/", track: "work-nadclinic" }],
   },
 ];
 
@@ -117,6 +135,17 @@ export default function Work() {
                     </li>
                   ))}
                 </ul>
+
+                <div className="mt-6 overflow-hidden rounded-2xl border border-[var(--line)] bg-[rgba(10,13,17,0.03)]">
+                  <Image
+                    src={item.image.src}
+                    alt={item.image.alt}
+                    width={1489}
+                    height={838}
+                    sizes="(min-width: 768px) 45vw, 92vw"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
 
                 <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
                   {item.links.map((link) => (
