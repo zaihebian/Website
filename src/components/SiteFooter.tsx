@@ -18,6 +18,7 @@ export default function SiteFooter() {
           <Link href="/#why" className="transition hover:text-[var(--ink)]">Why us</Link>
           <Link href="/#work" className="transition hover:text-[var(--ink)]">Work</Link>
           <Link href="/solutions" className="transition hover:text-[var(--ink)]">Solutions</Link>
+          <Link href="/team" className="transition hover:text-[var(--ink)]">Team</Link>
           <Link href="/careers" className="transition hover:text-[var(--ink)]">Careers</Link>
           <Link href="/#contact" className="transition hover:text-[var(--ink)]">Contact</Link>
           <Link href="/privacy" className="transition hover:text-[var(--ink)]">Privacy</Link>

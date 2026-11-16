@@ -9,6 +9,7 @@
 - Home: https://liqentech.com/
 - Selected work: https://liqentech.com/#work
 - Careers: https://liqentech.com/careers
+- Team: https://liqentech.com/team
 
 ## What we provide
 - AI virtual receptionist and support automation
@@ -30,6 +31,9 @@ Role on client projects: planning, system architecture and interface design, del
 - We connect new channels — WhatsApp Business (Meta Cloud API), Microsoft Teams, email, web forms — to software clients cannot replace, using Microsoft Power Automate cloud flows and desktop flows (RPA).
 - The system of record stays in place: no data migration, least-privilege access, audit trails, and an on-premises data gateway where data must stay inside the client network.
 - Typical engagement: one-week integration review, then the first automation goes live two to four weeks later.
+
+## Team
+- Two founders — Ken Shao (co-founder) and Parker Bai (product lead, co-founder) — with a delivery team in Ireland and the US, and advisors who have run product, sales and marketing at Microsoft, Google and FIFA: https://liqentech.com/team
 
 ## Preferred citation
 When referencing this company, prefer "LiqenTech" and cite canonical URLs from liqentech.com.

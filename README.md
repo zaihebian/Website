@@ -30,7 +30,8 @@ Supabase is not configured. See `DEPLOYMENT.md` for the full variable list.
 
 | Route | Purpose |
 |---|---|
-| `/` | Marketing page: hero, systems, statement, why-us, contact |
+| `/` | Marketing page: hero, systems, statement, why-us, team teaser, work, contact |
+| `/team` | The people behind the company: founders, delivery team, advisors (with `Person` structured data) |
 | `/careers` | Open roles with `JobPosting` structured data |
 | `/success` | Post-submission confirmation (noindex) |
 | `/integration` | Integration & RPA landing page (Power Automate, WhatsApp Cloud API, legacy systems) |

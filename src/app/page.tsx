@@ -6,6 +6,7 @@ import Statement from "@/components/Statement";
 import Systems from "@/components/Systems";
 import WhyUs from "@/components/WhyUs";
 import Work from "@/components/Work";
+import TeamTeaser from "@/components/TeamTeaser";
 import IntegrationBand from "@/components/IntegrationBand";
 import Contact from "@/components/Contact";
 import SiteFooter from "@/components/SiteFooter";
@@ -32,6 +33,7 @@ export default function HomePage() {
         <Systems />
         <Statement />
         <WhyUs />
+        <TeamTeaser />
         <Work />
         <IntegrationBand />
         <Contact />
