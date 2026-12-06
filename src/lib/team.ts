@@ -25,7 +25,7 @@ export const team: TeamMember[] = [
     id: "parker-bai",
     name: "Parker Bai",
     role: "Product Lead, Co-founder",
-    bio: "Parker leads product and engineering at LiqenTech, with a focus on practical AI systems and automation. He holds a Master's in IT from Maynooth University and a Master's in Computer Science (AI) from Jilin University, and is an AWS Certified Solutions Architect. Before moving into software and data work he spent seven years at State Grid Corporation of China as an electrical engineer, then a software and data systems manager.",
+    bio: "Parker leads product and engineering at LiqenTech, with a focus on practical AI systems and automation. He holds a Master's in IT from Maynooth University and a Master's in Computer Science (AI) from Jilin University, and is an AWS Certified Solutions Architect. Before moving into software and data work he spent seven years at State Grid Corporation of China(国家电网) as an electrical engineer, then a software and data systems manager.",
     photo: "/team/parker-bai.png",
     group: "team",
   },
