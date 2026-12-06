@@ -17,7 +17,7 @@ export default function IntegrationBand() {
           >
             <p className="text-[15px] font-medium leading-snug text-[var(--ink)] sm:text-base">
               Have a system you can&apos;t replace?
-              <span className="mt-0.5 block font-normal leading-snug text-[var(--ink-dim)] sm:mt-0 sm:ml-2 sm:inline">
+              <span className="mt-0.5 block leading-snug text-[var(--ink-dim)] sm:mt-0 sm:ml-2 sm:inline">
                 We connect WhatsApp, Teams and web forms to it — without a migration.
               </span>
             </p>

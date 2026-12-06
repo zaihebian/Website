@@ -14,8 +14,8 @@
   color-scheme: light;
   --bg: #f7f9fa;
   --ink: #0a0d11;
-  --ink-dim: rgba(10, 13, 17, 0.72);
-  --ink-faint: rgba(10, 13, 17, 0.62);
+  --ink-dim: rgba(10, 13, 17, 0.8);
+  --ink-faint: rgba(10, 13, 17, 0.72);
   --line: rgba(10, 13, 17, 0.1);
   --accent: #0d6e8c;
 }
@@ -30,9 +30,18 @@ html {
   }
 }
 
+/*
+  Body copy runs at 500 (medium) site-wide, and the two muted inks sit a shade
+  darker than they used to. Headings and labels stay at 600, so the gap between
+  a section title and the paragraph under it is one weight step instead of two,
+  and supporting prose reads as text rather than as placeholder grey. Weight is
+  set once on <body> and inherited; anything that genuinely needs another weight
+  still says so with a utility class.
+*/
 body {
   background: var(--bg);
   color: var(--ink);
+  font-weight: 500;
 }
 
 ::selection {
