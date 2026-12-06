@@ -15,7 +15,7 @@ type CaseStudy = {
   subtitle: string;
   role: string;
   points: string[];
-  image: { src: string; alt: string };
+  image: { src: string; alt: string; width: number; height: number };
   links: CaseLink[];
 };
 
@@ -35,6 +35,8 @@ const cases: CaseStudy[] = [
     image: {
       src: "/work/nadclinic.webp",
       alt: "The NADclinic treatment suite, with cellular-science imagery for the NAD+ and IV therapy pages",
+      width: 1489,
+      height: 838,
     },
     links: [{ label: "Visit nadclinic.com", url: "https://nadclinic.com/", track: "work-nadclinic" }],
   },
@@ -52,7 +54,9 @@ const cases: CaseStudy[] = [
     ],
     image: {
       src: "/work/clinicdesk.webp",
-      alt: "A patient booking from a phone while the clinic calendar confirms the appointment",
+      alt: "A patient booking a slot on her phone while the clinic coordinator's calendar shows the appointment confirmed",
+      width: 958,
+      height: 536,
     },
     links: [
       { label: "Product overview", url: "https://clinicdesk.liqentech.com/", track: "work-clinicdesk" },
@@ -74,6 +78,8 @@ const cases: CaseStudy[] = [
     image: {
       src: "/work/juusteel.webp",
       alt: "Steel coils on the mill floor and the live spot-price dashboards behind them",
+      width: 1489,
+      height: 838,
     },
     links: [{ label: "Visit juusteel.com", url: "https://www.juusteel.com/", track: "work-juusteel" }],
   },
@@ -92,6 +98,8 @@ const cases: CaseStudy[] = [
     image: {
       src: "/work/juusteel-quote.webp",
       alt: "Steel inventory, ISO certification and a drawing-to-quote flow",
+      width: 1489,
+      height: 838,
     },
     links: [{ label: "Visit the quote platform", url: "https://www.juusteel.com/quote/", track: "work-juusteel-quote" }],
   },
@@ -140,8 +148,8 @@ export default function Work() {
                   <Image
                     src={item.image.src}
                     alt={item.image.alt}
-                    width={1489}
-                    height={838}
+                    width={item.image.width}
+                    height={item.image.height}
                     sizes="(min-width: 768px) 45vw, 92vw"
                     className="h-full w-full object-cover"
                   />
