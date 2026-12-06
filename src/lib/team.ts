@@ -73,7 +73,7 @@ export const team: TeamMember[] = [
     id: "lingling-liu",
     name: "Dr Lingling Liu",
     role: "Marketing Advisor",
-    bio: "Lingling is founder and managing director of China Sports Business Consulting and holds a PhD in Sports Business from Coventry University. A former FIFA senior sales manager who also worked as a media officer at several FIFA World Cups, and a former journalist at CCTV5, she specialises in partnerships and communication between Chinese and Western markets.",
+    bio: "Lingling is founder and managing director of China Sports Business Consulting and holds a PhD in Sports Business from Coventry University. A former FIFA senior sales manager who also worked as a media officer at several FIFA World Cups, and a former journalist at CCTV5(央视体育), she specializes in partnerships and communication between Chinese and Western markets.",
     photo: "/team/lingling-liu.png",
     group: "advisors",
   },
