@@ -110,7 +110,7 @@ export default function Work() {
     <section id="work" className="relative scroll-mt-20 px-4 py-28 sm:px-6 lg:py-36" data-track-section="work">
       <div className="mx-auto max-w-7xl">
         <Reveal>
-          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">Selected work</p>
+          <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--accent)]">Selected projects</p>
           <h2 className="mt-4 max-w-3xl text-3xl font-semibold tracking-tighter text-[var(--ink)] sm:text-5xl">
             Products and platforms our team planned, designed or built
           </h2>
