@@ -7,8 +7,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://liqentech.
 export const SITE_SOURCE = "liqentech";
 export const CONTACT_EMAIL = "ken.shao@liqentech.com";
 export const CAREERS_EMAIL = "parkerjunb@liqentech.com";
-export const CONTACT_PHONE = "+353892665691";
-export const CONTACT_PHONE_LABEL = "+353 89 266 5691";
+export const CONTACT_PHONE = "+353899733651";
+export const CONTACT_PHONE_LABEL = "+353 899733651";
 
 /** Bump when the marketing copy changes; used as sitemap lastModified. */
-export const CONTENT_UPDATED_AT = "2026-11-16";
+export const CONTENT_UPDATED_AT = "2026-12-10";

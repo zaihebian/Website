@@ -9,7 +9,7 @@ import { useConsultation } from "@/components/ConsultationProvider";
 const links = [
   { href: "/#systems", label: "Systems" },
   { href: "/solutions", label: "Solutions" },
-  { href: "/#work", label: "Work" },
+  { href: "/#work", label: "Project" },
   { href: "/#why", label: "Why us" },
   { href: "/team", label: "Team" },
   { href: "/careers", label: "Careers" },
